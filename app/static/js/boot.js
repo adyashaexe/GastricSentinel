@@ -1,6 +1,6 @@
 /* Start-up. */
 (() => {
-  'use strict';
+  "use strict";
   const GS = window.GS;
   GS.route();
   GS.loadStatus();
